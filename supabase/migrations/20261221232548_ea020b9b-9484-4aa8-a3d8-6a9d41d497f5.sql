@@ -1,0 +1,1 @@
+DROP INDEX IF EXISTS pos.retail_refunds_payment_idx;

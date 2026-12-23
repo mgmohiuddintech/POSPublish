@@ -1,0 +1,1 @@
+CREATE INDEX purchase_attachments_company_idx ON pos.purchase_attachments (company_id);

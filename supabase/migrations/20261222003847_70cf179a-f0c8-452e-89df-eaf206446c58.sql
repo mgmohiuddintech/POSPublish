@@ -1,0 +1,2 @@
+ALTER TABLE pos.retail_items ADD COLUMN IF NOT EXISTS packs jsonb NOT NULL DEFAULT '[]'::jsonb;
+COMMENT ON COLUMN pos.retail_items.packs IS 'Scanned packs sold on this line: [{batch, expiry}] read from each pack''s QR code.';

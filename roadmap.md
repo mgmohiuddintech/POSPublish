@@ -1,0 +1,15 @@
+# Open tasks
+- [ ] Arabic on the website's own receipts and screens (not asked yet; the website stays English and its receipts do not print Arabic)
+- [ ] Print Arabic on a real printer: needs a new Android build and a try on the till
+- [ ] New shift process on the website: its shift box still closes without handing the cash to anyone (not asked; the app has it)
+- [ ] Try the new shift process on a till with real users: needs the website published and a new app build
+- [ ] Try the website collection code setup with a real phone and Google Authenticator: needs the website published
+- [ ] Try one-shift-per-device, the blocked sign-in and force close on a real till: needs the website published and a new app build
+- [ ] Try Permissions with real users: needs the website published
+- [ ] Try Sales Return with a real invoice, including a card and a customer-balance refund: needs the website published
+- [ ] Try the pharmacy code box with a real scanner and a real sale on the till: needs the website published and a new app build
+- [ ] Show a sale's batch and expiry on the receipt and in reports (not asked yet; they are saved with the sale)
+- [ ] Try Purchase with real data on the live website (saving raw material lines and a cash payment from an open shift): needs the website published
+- [ ] Try Pay on a partly paid purchase with real data, on the website and in the app: needs the website published and a new app build
+- [ ] A suppliers list, a purchase report, a screen to rename or remove raw materials, and counting raw material stock (not asked yet)
+- [ ] Try Purchase in the mobile app signed in on a till (list, new purchase, New raw material, cash from an open shift): needs the website published and a new app build

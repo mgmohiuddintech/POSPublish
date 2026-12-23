@@ -1,0 +1,3 @@
+CREATE POLICY "No direct access to purchases" ON pos.purchases FOR ALL TO anon, authenticated USING (false) WITH CHECK (false);
+CREATE POLICY "No direct access to purchase items" ON pos.purchase_items FOR ALL TO anon, authenticated USING (false) WITH CHECK (false);
+CREATE POLICY "No direct access to purchase payments" ON pos.purchase_payments FOR ALL TO anon, authenticated USING (false) WITH CHECK (false);

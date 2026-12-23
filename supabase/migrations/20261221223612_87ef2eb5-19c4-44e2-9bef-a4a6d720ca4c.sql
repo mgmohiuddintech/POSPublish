@@ -1,0 +1,1 @@
+ALTER TABLE pos.system_branding ADD COLUMN web_sale_enabled boolean NOT NULL DEFAULT true;

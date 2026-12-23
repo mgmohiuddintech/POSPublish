@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "BeanzPOS",
+    "slug": "pa516ce846a194bdda0f60bfef121da4d",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "pa516ce846a194bdda0f60bfef121da4d",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.mobilebeanzposlive.td68c6",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "BeanzPOS connects to your receipt printer on the shop's network to print receipts."
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "./plugins/bluetooth-build-config",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "android": {
+      "package": "app.mobilebeanzposlive.td68c6",
+      "permissions": [
+        "android.permission.BLUETOOTH_CONNECT"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.BLUETOOTH_SCAN"
+      ],
+      "versionCode": 2
+    }
+  }
+}

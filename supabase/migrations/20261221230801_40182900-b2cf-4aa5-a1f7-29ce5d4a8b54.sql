@@ -1,0 +1,2 @@
+ALTER TABLE pos.user_companies ADD COLUMN IF NOT EXISTS hidden_screens text[] NOT NULL DEFAULT '{}';
+COMMENT ON COLUMN pos.user_companies.hidden_screens IS 'Website screens the company admin switched off for this user (Permissions). Empty = every screen the role has.';

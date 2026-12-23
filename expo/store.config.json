@@ -1,0 +1,35 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "BeanzPOS: Point of Sale",
+        "subtitle": "Orders, tills, stock & reports",
+        "description": "Run your counter from one clean screen. BeanzPOS gives your team a fast way to take orders, apply offers and keep every sale in order.\n\nSign in, open your till and start selling. Choose a table or attach a customer, add items from your menu and send the order when it is ready. Need to pause? Hold an order and come back to it later.\n\nStay in control of pricing. Set your currency, your tax rate and the payment methods you accept. Apply an order discount or pick from the offers your business is running.\n\nKeep an eye on stock. Check item levels and record adjustments with a reason, so your counts stay trustworthy.\n\nSee how the day went. Sales and payments reports show you what came in and how customers paid.\n\nBuilt for teams with more than one location. Your admin assigns each person to a branch, so staff see the right menu and the right orders.\n\nReceipt printing is supported over Bluetooth and network connections, so the paperwork keeps pace with the queue.",
+        "keywords": [
+          "cashier",
+          "register",
+          "restaurant",
+          "cafe",
+          "retail",
+          "checkout",
+          "inventory",
+          "receipt",
+          "printer",
+          "sales",
+          "tax"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "BeanzPOS: Cafe Register",
+        "shortDescription": "Simple till for orders, offers, stock, tax and sales reports across branches.",
+        "fullDescription": "BeanzPOS is a point of sale app that helps cafes, restaurants and shops run the counter with less fuss. Staff sign in, open the till and start taking orders right away.\n\nTake orders quickly\nPick a table or attach a customer, add items from the menu and send the order when it is ready. If the queue gets busy, hold an order and return to it later. Orders can be reviewed before they go out, so mistakes are easier to catch.\n\nOffers and discounts\nApply a discount to a whole order or choose from the offers that are currently running. Staff can see at a glance which promotions are active for the branch.\n\nTax, currency and payment methods\nSet the currency your business uses, enter a tax rate from 0 to 100 percent and choose which payment methods to accept. A rate of zero means no tax is added.\n\nStock control\nCheck inventory levels for each item and record changes with a reason. That keeps counts accurate and makes it easier to spot where stock is going.\n\nReports\nReview sales and payments to understand how the day went and how customers chose to pay.\n\nMade for multiple locations\nAdmins assign each team member to a branch, so everyone works with the right menu, orders and stock for where they are. People without a branch are asked to contact their admin.\n\nReceipt printing\nConnect a receipt printer over Bluetooth or the local network, or use a supported built-in printer, to hand customers a printed receipt.\n\nIf you need a straightforward register for a small team or a growing group of branches, this app covers the daily essentials from the first order to the closing report."
+      }
+    }
+  }
+}

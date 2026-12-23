@@ -1,0 +1,5 @@
+# Sites that may list this device's printers and print through the helper.
+# One address per line, without a path. Lines starting with # are ignored.
+https://posways.beanzinnovations.com
+https://beanz-order-and-ticket.lovable.app
+https://id-preview--e100d3b7-b6dc-45ab-ad8c-36103b403405.lovable.app

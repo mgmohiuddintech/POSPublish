@@ -1,0 +1,2 @@
+ALTER TABLE pos.user_companies ADD COLUMN IF NOT EXISTS extra_screens text[] NOT NULL DEFAULT '{}';
+COMMENT ON COLUMN pos.user_companies.extra_screens IS 'Website screens the company admin gave this user beyond their role (Permissions). Only screens the server lists as grantable count.';

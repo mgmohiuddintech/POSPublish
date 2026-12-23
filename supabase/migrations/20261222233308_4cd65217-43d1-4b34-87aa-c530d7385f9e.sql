@@ -1,0 +1,2 @@
+alter table pos.products add column if not exists variant_sort integer not null default 0;
+comment on column pos.products.variant_sort is 'The place of this choice among the choices of its shared item; the first one is the item''s default (Regular).';

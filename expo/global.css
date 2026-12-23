@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RGB channels so tailwind.config.ts can add alpha; lib/theme.ts mirrors them as hex. BeanzPOS: the paper
+   till receipt (white ground, navy ink) with the orange of the built-in Black and Orange theme on what is selected.
+   The system admin's theme replaces --primary and --primary-foreground at the root of the app (app/_layout.tsx). */
+@layer base {
+  :root {
+    --background: 255 255 255;
+    --foreground: 15 27 51;
+    --card: 244 245 248;
+    --card-foreground: 15 27 51;
+    --primary: 232 89 12;
+    --primary-foreground: 255 255 255;
+    --secondary: 236 238 242;
+    --secondary-foreground: 15 27 51;
+    --muted: 236 238 242;
+    --muted-foreground: 86 96 122;
+    --destructive: 179 38 30;
+    --destructive-foreground: 255 255 255;
+    --border: 227 230 236;
+    --input: 236 238 242;
+  }
+
+  .dark:root {
+    --background: 11 18 32;
+    --foreground: 243 245 250;
+    --card: 21 29 46;
+    --card-foreground: 243 245 250;
+    --primary: 232 89 12;
+    --primary-foreground: 255 255 255;
+    --secondary: 31 42 64;
+    --secondary-foreground: 243 245 250;
+    --muted: 31 42 64;
+    --muted-foreground: 163 172 194;
+    --destructive: 255 107 97;
+    --destructive-foreground: 26 5 6;
+    --border: 42 53 80;
+    --input: 31 42 64;
+  }
+}
+
+/* react-native-web lets Text flex-shrink (native Yoga does not), so a one-line
+   tab label in the fixed-height tab item gets squeezed and clips its glyphs. */
+[role="tablist"] [role="tab"] > div[dir] {
+  flex-shrink: 0;
+}
